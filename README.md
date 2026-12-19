@@ -1,4 +1,18 @@
-# FlowRoom — tecnologia com propósito em sala de aula
+<div align="center">
+
+# FlowRoom
+
+**Tecnologia com propósito em sala de aula**
+
+![Hackathon: HACKTUDO 2026](https://img.shields.io/badge/Hackathon-HACKTUDO%202026-8B5CF6?style=flat-square&labelColor=161B22) ![Backend: Flask](https://img.shields.io/badge/Backend-Flask-8B5CF6?style=flat-square&labelColor=161B22) ![Database: Supabase](https://img.shields.io/badge/Database-Supabase-2E8B69?style=flat-square&labelColor=161B22) ![Status: MVP](https://img.shields.io/badge/Status-MVP-8B5CF6?style=flat-square&labelColor=161B22)
+
+[Acessar o projeto ↗](https://flowroom-7vml.onrender.com) · [Arquitetura](docs/architecture.md) · [API](docs/api.md)
+
+</div>
+
+---
+
+<p align="center"><img src="frontend/img/logo_modoescuro.png" alt="Logo FlowRoom" width="240"></p>
 
 O FlowRoom ajuda professores a decidir quando, por quem e para qual finalidade smartphones são usados durante uma atividade, alternando pesquisa digital e colaboração presencial.
 
