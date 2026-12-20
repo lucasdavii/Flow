@@ -2,9 +2,9 @@
 
 # FlowRoom
 
-**Tecnologia com propósito em sala de aula**
+**Plataforma de atividades colaborativas para sala de aula**
 
-![Hackathon: HACKTUDO 2026](https://img.shields.io/badge/Hackathon-HACKTUDO%202026-8B5CF6?style=flat-square&labelColor=161B22) ![Backend: Flask](https://img.shields.io/badge/Backend-Flask-8B5CF6?style=flat-square&labelColor=161B22) ![Database: Supabase](https://img.shields.io/badge/Database-Supabase-2E8B69?style=flat-square&labelColor=161B22) ![Status: MVP](https://img.shields.io/badge/Status-MVP-8B5CF6?style=flat-square&labelColor=161B22)
+![Hackathon: HACKTUDO 2026](https://img.shields.io/badge/Hackathon-HACKTUDO%202026-1B4675?style=flat-square&labelColor=161B22) ![Backend: Flask](https://img.shields.io/badge/Backend-Flask-1B4675?style=flat-square&labelColor=161B22) ![Database: Supabase](https://img.shields.io/badge/Database-Supabase-2E8B69?style=flat-square&labelColor=161B22) ![Status: MVP](https://img.shields.io/badge/Status-MVP-1B4675?style=flat-square&labelColor=161B22)
 
 [Acessar o projeto ↗](https://flowroom-7vml.onrender.com) · [Arquitetura](docs/architecture.md) · [API](docs/api.md)
 
@@ -118,11 +118,18 @@ python3 -m backend.app
 
 Abra `http://127.0.0.1:5000`. As páginas do frontend ficam em `frontend/` e são servidas pelo Flask.
 
-Para executar os testes:
+## Testes e qualidade
 
 ```bash
-pytest
+python -m pytest
 ```
+
+A suíte em [`tests/`](tests/) inclui casos de criação, entrada e avanço de sessões, registro das sínteses e resultados. Dois conjuntos de regressão merecem destaque:
+
+- [`test_concurrency_regressions.py`](tests/test_concurrency_regressions.py): entradas simultâneas, limite de integrantes e mudanças de etapa concorrentes.
+- [`test_http_regressions.py`](tests/test_http_regressions.py): JSON inválido, caracteres inválidos, autenticação e formato das respostas de erro.
+
+Para a demonstração manual, utilize o roteiro em **Experimente o fluxo**.
 
 ## Autores
 
